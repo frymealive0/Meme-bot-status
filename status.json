@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T07:55:06Z",
+ "updated": "2026-12-21T10:26:13Z",
  "trade_usd": 25.0,
- "closed_trades": 9,
+ "closed_trades": 11,
  "wins": 4,
- "net": -4.56,
+ "net": -14.47,
  "positions": [
   {
    "coin": "TWO",
@@ -22,19 +22,31 @@
   {
    "coin": "Cheese",
    "pool": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
-   "entry_price": 0.0006359492274633755,
-   "entry_at": "2026-12-21 03:10",
+   "entry_price": 0.000639805259254128,
+   "entry_at": "2026-12-21 09:40",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.012,
+   "cost": 0.0079,
    "banked": 0.0,
-   "peak": 0.0008471876366725944,
-   "stop_price": 0.0004451644592243628,
+   "peak": 0.0007049269242386992,
+   "stop_price": 0.00044786368147788953,
    "trail_price": null,
-   "sell_by": "2026-12-21 09:10"
+   "sell_by": "2026-12-21 15:40"
   }
  ],
  "last_closed": [
+  {
+   "coin": "Cheese",
+   "pnl": -1.72,
+   "reason": "time stop",
+   "at": "2026-12-21 09:05"
+  },
+  {
+   "coin": "MISANTHROPIC",
+   "pnl": -8.19,
+   "reason": "hard stop",
+   "at": "2026-12-21 09:30"
+  },
   {
    "coin": "DMR",
    "pnl": -1.5,
@@ -52,18 +64,6 @@
    "pnl": -8.34,
    "reason": "hard stop",
    "at": "2026-12-21 07:45"
-  },
-  {
-   "coin": "FAKE",
-   "pnl": 0.08,
-   "reason": "time stop",
-   "at": "2026-12-21 04:20"
-  },
-  {
-   "coin": "TINFOIL",
-   "pnl": -1.77,
-   "reason": "time stop",
-   "at": "2026-12-21 04:35"
   }
  ]
 }
