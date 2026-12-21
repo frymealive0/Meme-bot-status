@@ -1,10 +1,24 @@
 {
- "updated": "2026-12-21T16:15:13Z",
+ "updated": "2026-12-21T19:20:11Z",
  "trade_usd": 25.0,
- "closed_trades": 16,
- "wins": 5,
- "net": -44.62,
+ "closed_trades": 19,
+ "wins": 7,
+ "net": -33.39,
  "positions": [
+  {
+   "coin": "INSTAR",
+   "pool": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
+   "entry_price": 0.0003336126222917062,
+   "entry_at": "2026-12-21 17:10",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.009,
+   "banked": 0.0,
+   "peak": 0.00039006928589123565,
+   "stop_price": 0.0002335288356041943,
+   "trail_price": null,
+   "sell_by": "2026-12-21 23:10"
+  },
   {
    "coin": "TWO",
    "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
@@ -28,7 +42,7 @@
    "took_half": false,
    "cost": 0.0066,
    "banked": 0.0,
-   "peak": 0.0005429898570781412,
+   "peak": 0.0005556798149769438,
    "stop_price": 0.0003490919800983465,
    "trail_price": null,
    "sell_by": "2026-12-21 21:25"
@@ -48,34 +62,6 @@
    "sell_by": "2026-12-21 19:40"
   },
   {
-   "coin": "FROGBOY",
-   "pool": "F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n",
-   "entry_price": 0.0001721600005447691,
-   "entry_at": "2026-12-21 15:45",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.15,
-   "banked": 0.0,
-   "peak": 0.0001790003377084895,
-   "stop_price": 0.00012051200038133835,
-   "trail_price": null,
-   "sell_by": "2026-12-21 21:45"
-  },
-  {
-   "coin": "SOLC",
-   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-   "entry_price": 0.0005303790529330957,
-   "entry_at": "2026-12-21 11:50",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.012,
-   "banked": 0.0,
-   "peak": 0.00104345706925421,
-   "stop_price": 0.00037126533705316697,
-   "trail_price": null,
-   "sell_by": "2026-12-21 17:50"
-  },
-  {
    "coin": "PARTY",
    "pool": "FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i",
    "entry_price": 0.00019468744684767505,
@@ -90,35 +76,53 @@
    "sell_by": "2026-12-21 20:45"
   },
   {
-   "coin": "bun",
-   "pool": "9Sa4aiB1XG9gZzcTPTcMduvgg3guE53PbyJQSZ6oyT2V",
-   "entry_price": 0.00030351443090593843,
-   "entry_at": "2026-12-21 10:40",
+   "coin": "BANTHROPIC",
+   "pool": "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt",
+   "entry_price": 0.0016655547009307688,
+   "entry_at": "2026-12-21 17:30",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.012,
+   "cost": 0.0168,
    "banked": 0.0,
-   "peak": 0.00035783416996906597,
-   "stop_price": 0.00021246010163415688,
+   "peak": 0.0018160672282113662,
+   "stop_price": 0.0011658882906515381,
    "trail_price": null,
-   "sell_by": "2026-12-21 16:40"
+   "sell_by": "2026-12-21 23:30"
   },
   {
    "coin": "SOLC",
    "pool": "DoDVVWc1V2DfimaYzFwrVcRpixrACC17zC2XzUEsvfJN",
    "entry_price": 0.0008431468254976058,
    "entry_at": "2026-12-21 13:50",
-   "remaining": 1.0,
-   "took_half": false,
+   "remaining": 0.5,
+   "took_half": true,
    "cost": 0.079,
-   "banked": 0.0,
-   "peak": 0.001038822067072699,
+   "banked": 21.3392,
+   "peak": 0.0020667213079157603,
    "stop_price": 0.000590202777848324,
-   "trail_price": null,
+   "trail_price": 0.0015500409809368202,
    "sell_by": "2026-12-21 19:50"
   }
  ],
  "last_closed": [
+  {
+   "coin": "bun",
+   "pnl": 0.87,
+   "reason": "time stop",
+   "at": "2026-12-21 17:45"
+  },
+  {
+   "coin": "SOLC",
+   "pnl": 22.76,
+   "reason": "time stop",
+   "at": "2026-12-21 17:45"
+  },
+  {
+   "coin": "FROGBOY",
+   "pnl": -12.4,
+   "reason": "hard stop",
+   "at": "2026-12-21 16:50"
+  },
   {
    "coin": "BANTHROPIC",
    "pnl": -8.78,
@@ -130,24 +134,6 @@
    "pnl": 1.03,
    "reason": "time stop",
    "at": "2026-12-21 15:35"
-  },
-  {
-   "coin": "PARTY",
-   "pnl": -9.29,
-   "reason": "hard stop",
-   "at": "2026-12-21 12:50"
-  },
-  {
-   "coin": "MISANTHROPIC",
-   "pnl": -10.06,
-   "reason": "hard stop",
-   "at": "2026-12-21 11:55"
-  },
-  {
-   "coin": "TWO",
-   "pnl": -3.05,
-   "reason": "time stop",
-   "at": "2026-12-21 11:10"
   }
  ]
 }
