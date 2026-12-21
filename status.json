@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T01:58:24Z",
+ "updated": "2026-12-21T04:24:37Z",
  "trade_usd": 25.0,
- "closed_trades": 1,
+ "closed_trades": 2,
  "wins": 1,
- "net": 26.56,
+ "net": 18.64,
  "positions": [
   {
    "coin": "INSTAR",
@@ -14,7 +14,7 @@
    "took_half": false,
    "cost": 0.0108,
    "banked": 0.0,
-   "peak": 0.0007866884754246225,
+   "peak": 0.001127383825885501,
    "stop_price": 0.000493613793876212,
    "trail_price": null,
    "sell_by": "2026-12-21 07:20"
@@ -62,18 +62,18 @@
    "sell_by": "2026-12-21 04:25"
   },
   {
-   "coin": "SCLAUDE",
-   "pool": "YQdjXfQEKem4mbpFZscxfPuBeNBxhu4ejnXYCbUZ8aF",
-   "entry_price": 0.0004855857905488396,
-   "entry_at": "2026-12-21 01:35",
+   "coin": "Cheese",
+   "pool": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
+   "entry_price": 0.0006359492274633755,
+   "entry_at": "2026-12-21 03:10",
    "remaining": 1.0,
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.0005182042913395857,
-   "stop_price": 0.00033991005338418766,
+   "peak": 0.0007043291302290712,
+   "stop_price": 0.0004451644592243628,
    "trail_price": null,
-   "sell_by": "2026-12-21 07:35"
+   "sell_by": "2026-12-21 09:10"
   },
   {
    "coin": "DMR",
@@ -84,13 +84,19 @@
    "took_half": false,
    "cost": 0.009,
    "banked": 0.0,
-   "peak": 0.00023834148578148913,
+   "peak": 0.00024239110421684487,
    "stop_price": 0.00016417718676541343,
    "trail_price": null,
    "sell_by": "2026-12-21 07:20"
   }
  ],
  "last_closed": [
+  {
+   "coin": "SCLAUDE",
+   "pnl": -7.92,
+   "reason": "hard stop",
+   "at": "2026-12-21 02:05"
+  },
   {
    "coin": "SixM",
    "pnl": 26.56,
