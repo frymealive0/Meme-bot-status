@@ -1,65 +1,23 @@
 {
- "updated": "2026-12-21T04:24:37Z",
+ "updated": "2026-12-21T07:55:06Z",
  "trade_usd": 25.0,
- "closed_trades": 2,
- "wins": 1,
- "net": 18.64,
+ "closed_trades": 9,
+ "wins": 4,
+ "net": -4.56,
  "positions": [
-  {
-   "coin": "INSTAR",
-   "pool": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
-   "entry_price": 0.0007051625626803029,
-   "entry_at": "2026-12-21 01:20",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.0108,
-   "banked": 0.0,
-   "peak": 0.001127383825885501,
-   "stop_price": 0.000493613793876212,
-   "trail_price": null,
-   "sell_by": "2026-12-21 07:20"
-  },
   {
    "coin": "TWO",
    "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
-   "entry_price": 0.0023169199794203315,
-   "entry_at": "2026-12-20 22:25",
+   "entry_price": 0.002411969454186251,
+   "entry_at": "2026-12-21 05:15",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.0028,
+   "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.0027534216252963397,
-   "stop_price": 0.0016218439855942319,
+   "peak": 0.0027713677301651916,
+   "stop_price": 0.0016883786179303756,
    "trail_price": null,
-   "sell_by": "2026-12-21 04:25"
-  },
-  {
-   "coin": "TINFOIL",
-   "pool": "4GVHSD4mT92qZCEe1YaJNYQBmRn65Mzyu6zGBDCyckNP",
-   "entry_price": 0.00047664848053041064,
-   "entry_at": "2026-12-20 22:40",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.0091,
-   "banked": 0.0,
-   "peak": 0.0004950021046466923,
-   "stop_price": 0.0003336539363712874,
-   "trail_price": null,
-   "sell_by": "2026-12-21 04:40"
-  },
-  {
-   "coin": "FAKE",
-   "pool": "4DhNz7ZMUsJdst9hu3unFeWMwuf8TY6EAF8BpiuHFu6c",
-   "entry_price": 0.0002685208364506851,
-   "entry_at": "2026-12-20 22:25",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.0143,
-   "banked": 0.0,
-   "peak": 0.0002994468270016712,
-   "stop_price": 0.00018796458551547954,
-   "trail_price": null,
-   "sell_by": "2026-12-21 04:25"
+   "sell_by": "2026-12-21 11:15"
   },
   {
    "coin": "Cheese",
@@ -70,38 +28,42 @@
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.0007043291302290712,
+   "peak": 0.0008471876366725944,
    "stop_price": 0.0004451644592243628,
    "trail_price": null,
    "sell_by": "2026-12-21 09:10"
-  },
-  {
-   "coin": "DMR",
-   "pool": "84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7",
-   "entry_price": 0.00023453883823630492,
-   "entry_at": "2026-12-21 01:20",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.009,
-   "banked": 0.0,
-   "peak": 0.00024239110421684487,
-   "stop_price": 0.00016417718676541343,
-   "trail_price": null,
-   "sell_by": "2026-12-21 07:20"
   }
  ],
  "last_closed": [
   {
-   "coin": "SCLAUDE",
-   "pnl": -7.92,
-   "reason": "hard stop",
-   "at": "2026-12-21 02:05"
+   "coin": "DMR",
+   "pnl": -1.5,
+   "reason": "time stop",
+   "at": "2026-12-21 07:25"
   },
   {
-   "coin": "SixM",
-   "pnl": 26.56,
-   "reason": "trailing stop",
-   "at": "2026-12-20 23:30"
+   "coin": "SCLAUDE",
+   "pnl": -12.13,
+   "reason": "hard stop",
+   "at": "2026-12-21 07:35"
+  },
+  {
+   "coin": "MISANTHROPIC",
+   "pnl": -8.34,
+   "reason": "hard stop",
+   "at": "2026-12-21 07:45"
+  },
+  {
+   "coin": "FAKE",
+   "pnl": 0.08,
+   "reason": "time stop",
+   "at": "2026-12-21 04:20"
+  },
+  {
+   "coin": "TINFOIL",
+   "pnl": -1.77,
+   "reason": "time stop",
+   "at": "2026-12-21 04:35"
   }
  ]
 }
