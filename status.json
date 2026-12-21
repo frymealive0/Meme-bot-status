@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:38:13Z",
+ "updated": "2026-12-21T01:58:24Z",
  "trade_usd": 25.0,
  "closed_trades": 1,
  "wins": 1,
@@ -14,7 +14,7 @@
    "took_half": false,
    "cost": 0.0108,
    "banked": 0.0,
-   "peak": 0.0007124258388266911,
+   "peak": 0.0007866884754246225,
    "stop_price": 0.000493613793876212,
    "trail_price": null,
    "sell_by": "2026-12-21 07:20"
@@ -62,6 +62,20 @@
    "sell_by": "2026-12-21 04:25"
   },
   {
+   "coin": "SCLAUDE",
+   "pool": "YQdjXfQEKem4mbpFZscxfPuBeNBxhu4ejnXYCbUZ8aF",
+   "entry_price": 0.0004855857905488396,
+   "entry_at": "2026-12-21 01:35",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.012,
+   "banked": 0.0,
+   "peak": 0.0005182042913395857,
+   "stop_price": 0.00033991005338418766,
+   "trail_price": null,
+   "sell_by": "2026-12-21 07:35"
+  },
+  {
    "coin": "DMR",
    "pool": "84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7",
    "entry_price": 0.00023453883823630492,
@@ -70,7 +84,7 @@
    "took_half": false,
    "cost": 0.009,
    "banked": 0.0,
-   "peak": 0.00023453883823630492,
+   "peak": 0.00023834148578148913,
    "stop_price": 0.00016417718676541343,
    "trail_price": null,
    "sell_by": "2026-12-21 07:20"
