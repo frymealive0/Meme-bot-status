@@ -1,24 +1,10 @@
 {
- "updated": "2026-12-21T10:26:13Z",
+ "updated": "2026-12-21T13:35:08Z",
  "trade_usd": 25.0,
- "closed_trades": 11,
+ "closed_trades": 14,
  "wins": 4,
- "net": -14.47,
+ "net": -36.87,
  "positions": [
-  {
-   "coin": "TWO",
-   "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
-   "entry_price": 0.002411969454186251,
-   "entry_at": "2026-12-21 05:15",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.012,
-   "banked": 0.0,
-   "peak": 0.0027713677301651916,
-   "stop_price": 0.0016883786179303756,
-   "trail_price": null,
-   "sell_by": "2026-12-21 11:15"
-  },
   {
    "coin": "Cheese",
    "pool": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
@@ -28,13 +14,73 @@
    "took_half": false,
    "cost": 0.0079,
    "banked": 0.0,
-   "peak": 0.0007049269242386992,
+   "peak": 0.001022707983393127,
    "stop_price": 0.00044786368147788953,
    "trail_price": null,
    "sell_by": "2026-12-21 15:40"
+  },
+  {
+   "coin": "SOLC",
+   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+   "entry_price": 0.0005303790529330957,
+   "entry_at": "2026-12-21 11:50",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.012,
+   "banked": 0.0,
+   "peak": 0.0009021980825643871,
+   "stop_price": 0.00037126533705316697,
+   "trail_price": null,
+   "sell_by": "2026-12-21 17:50"
+  },
+  {
+   "coin": "BANTHROPIC",
+   "pool": "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt",
+   "entry_price": 0.00246408844054511,
+   "entry_at": "2026-12-21 12:40",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.012,
+   "banked": 0.0,
+   "peak": 0.0026499741859150544,
+   "stop_price": 0.0017248619083815768,
+   "trail_price": null,
+   "sell_by": "2026-12-21 18:40"
+  },
+  {
+   "coin": "bun",
+   "pool": "9Sa4aiB1XG9gZzcTPTcMduvgg3guE53PbyJQSZ6oyT2V",
+   "entry_price": 0.00030351443090593843,
+   "entry_at": "2026-12-21 10:40",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.012,
+   "banked": 0.0,
+   "peak": 0.00035205547803321874,
+   "stop_price": 0.00021246010163415688,
+   "trail_price": null,
+   "sell_by": "2026-12-21 16:40"
   }
  ],
  "last_closed": [
+  {
+   "coin": "PARTY",
+   "pnl": -9.29,
+   "reason": "hard stop",
+   "at": "2026-12-21 12:50"
+  },
+  {
+   "coin": "MISANTHROPIC",
+   "pnl": -10.06,
+   "reason": "hard stop",
+   "at": "2026-12-21 11:55"
+  },
+  {
+   "coin": "TWO",
+   "pnl": -3.05,
+   "reason": "time stop",
+   "at": "2026-12-21 11:10"
+  },
   {
    "coin": "Cheese",
    "pnl": -1.72,
@@ -46,24 +92,6 @@
    "pnl": -8.19,
    "reason": "hard stop",
    "at": "2026-12-21 09:30"
-  },
-  {
-   "coin": "DMR",
-   "pnl": -1.5,
-   "reason": "time stop",
-   "at": "2026-12-21 07:25"
-  },
-  {
-   "coin": "SCLAUDE",
-   "pnl": -12.13,
-   "reason": "hard stop",
-   "at": "2026-12-21 07:35"
-  },
-  {
-   "coin": "MISANTHROPIC",
-   "pnl": -8.34,
-   "reason": "hard stop",
-   "at": "2026-12-21 07:45"
   }
  ]
 }
