@@ -1,23 +1,51 @@
 {
- "updated": "2026-12-21T22:03:15Z",
+ "updated": "2026-12-22T01:36:26Z",
  "trade_usd": 25.0,
- "closed_trades": 26,
+ "closed_trades": 28,
  "wins": 9,
- "net": -40.08,
+ "net": -53.53,
  "positions": [
+  {
+   "coin": "INSTAR",
+   "pool": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
+   "entry_price": 0.0002821868072080008,
+   "entry_at": "2026-12-21 22:40",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.012,
+   "banked": 0.0,
+   "peak": 0.00031957993269349867,
+   "stop_price": 0.00019753076504560056,
+   "trail_price": null,
+   "sell_by": "2026-12-22 04:40"
+  },
+  {
+   "coin": "TINFOIL",
+   "pool": "4GVHSD4mT92qZCEe1YaJNYQBmRn65Mzyu6zGBDCyckNP",
+   "entry_price": 0.000597613396453591,
+   "entry_at": "2026-12-22 01:15",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0303,
+   "banked": 0.0,
+   "peak": 0.0006023753867228308,
+   "stop_price": 0.00041832937751751367,
+   "trail_price": null,
+   "sell_by": "2026-12-22 07:15"
+  },
   {
    "coin": "BANTHROPIC",
    "pool": "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt",
-   "entry_price": 0.0016655547009307688,
-   "entry_at": "2026-12-21 17:30",
+   "entry_price": 0.0017299605799820227,
+   "entry_at": "2026-12-21 23:45",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.0168,
+   "cost": 0.0284,
    "banked": 0.0,
-   "peak": 0.0022809730240398803,
-   "stop_price": 0.0011658882906515381,
+   "peak": 0.002127032581336451,
+   "stop_price": 0.0012109724059874158,
    "trail_price": null,
-   "sell_by": "2026-12-21 23:30"
+   "sell_by": "2026-12-22 05:45"
   },
   {
    "coin": "bun",
@@ -28,27 +56,25 @@
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.0002950480976174589,
+   "peak": 0.00038426358350774487,
    "stop_price": 0.00020590882034859193,
    "trail_price": null,
    "sell_by": "2026-12-22 02:50"
-  },
-  {
-   "coin": "SOLC",
-   "pool": "DoDVVWc1V2DfimaYzFwrVcRpixrACC17zC2XzUEsvfJN",
-   "entry_price": 0.003045617067244224,
-   "entry_at": "2026-12-21 20:35",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.0086,
-   "banked": 0.0,
-   "peak": 0.005896755298796905,
-   "stop_price": 0.002131931947070957,
-   "trail_price": null,
-   "sell_by": "2026-12-22 02:35"
   }
  ],
  "last_closed": [
+  {
+   "coin": "SOLC",
+   "pnl": -8.17,
+   "reason": "hard stop",
+   "at": "2026-12-22 00:25"
+  },
+  {
+   "coin": "BANTHROPIC",
+   "pnl": -5.28,
+   "reason": "time stop",
+   "at": "2026-12-21 23:25"
+  },
   {
    "coin": "SOLC",
    "pnl": 15.95,
@@ -66,18 +92,6 @@
    "pnl": -1.05,
    "reason": "time stop",
    "at": "2026-12-21 19:45"
-  },
-  {
-   "coin": "MISANTHROPIC",
-   "pnl": -7.92,
-   "reason": "hard stop",
-   "at": "2026-12-21 21:10"
-  },
-  {
-   "coin": "TINFOIL",
-   "pnl": 6.55,
-   "reason": "time stop",
-   "at": "2026-12-21 21:20"
   }
  ]
 }
