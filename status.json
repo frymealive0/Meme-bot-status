@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-22T10:17:21Z",
+ "updated": "2026-12-22T13:34:05Z",
  "trade_usd": 25.0,
- "closed_trades": 34,
- "wins": 11,
- "net": -67.73,
+ "closed_trades": 36,
+ "wins": 12,
+ "net": -69.53,
  "positions": [
   {
-   "coin": "INSTAR",
-   "pool": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
-   "entry_price": 0.0002610559423521916,
-   "entry_at": "2026-12-22 07:15",
+   "coin": "bun",
+   "pool": "9Sa4aiB1XG9gZzcTPTcMduvgg3guE53PbyJQSZ6oyT2V",
+   "entry_price": 0.0004814889139697307,
+   "entry_at": "2026-12-22 13:10",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0176,
+   "banked": 0.0,
+   "peak": 0.0005364502075078885,
+   "stop_price": 0.00033704223977881146,
+   "trail_price": null,
+   "sell_by": "2026-12-22 19:10"
+  },
+  {
+   "coin": "SOLC",
+   "pool": "DoDVVWc1V2DfimaYzFwrVcRpixrACC17zC2XzUEsvfJN",
+   "entry_price": 0.0016152594832792263,
+   "entry_at": "2026-12-22 10:15",
    "remaining": 1.0,
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.000300631629925599,
-   "stop_price": 0.00018273915964653412,
+   "peak": 0.002690845452310925,
+   "stop_price": 0.0011306816382954583,
    "trail_price": null,
-   "sell_by": "2026-12-22 13:15"
-  },
-  {
-   "coin": "bun",
-   "pool": "9Sa4aiB1XG9gZzcTPTcMduvgg3guE53PbyJQSZ6oyT2V",
-   "entry_price": 0.0004076506574532132,
-   "entry_at": "2026-12-22 05:30",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.0159,
-   "banked": 0.0,
-   "peak": 0.0004572225219254868,
-   "stop_price": 0.00028535546021724923,
-   "trail_price": null,
-   "sell_by": "2026-12-22 11:30"
+   "sell_by": "2026-12-22 16:15"
   },
   {
    "coin": "Cheese",
@@ -42,10 +42,24 @@
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.0006876678178410822,
+   "peak": 0.0008837162855648472,
    "stop_price": 0.00044496883777418733,
    "trail_price": null,
    "sell_by": "2026-12-22 16:00"
+  },
+  {
+   "coin": "CLANKER",
+   "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+   "entry_price": 0.0009823579625689077,
+   "entry_at": "2026-12-22 10:25",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0193,
+   "banked": 0.0,
+   "peak": 0.0010531583590597231,
+   "stop_price": 0.0006876505737982353,
+   "trail_price": null,
+   "sell_by": "2026-12-22 16:25"
   },
   {
    "coin": "CLANKER",
@@ -70,13 +84,53 @@
    "took_half": false,
    "cost": 0.0126,
    "banked": 0.0,
-   "peak": 0.00017881457615588102,
+   "peak": 0.00018836961476690557,
    "stop_price": 0.00012517020330911672,
    "trail_price": null,
    "sell_by": "2026-12-22 14:55"
+  },
+  {
+   "coin": "TWO",
+   "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+   "entry_price": 0.0019912365905158133,
+   "entry_at": "2026-12-22 11:25",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0062,
+   "banked": 0.0,
+   "peak": 0.001992422528147548,
+   "stop_price": 0.0013938656133610692,
+   "trail_price": null,
+   "sell_by": "2026-12-22 17:25"
+  },
+  {
+   "coin": "YOKAI",
+   "pool": "Bwt31eQtPzksWjWtYEgDgBayjYodVj6YNasU5vewqWvS",
+   "entry_price": 0.00016205201926128214,
+   "entry_at": "2026-12-22 13:00",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.012,
+   "banked": 0.0,
+   "peak": 0.0002402789617941246,
+   "stop_price": 0.00011343641348289749,
+   "trail_price": null,
+   "sell_by": "2026-12-22 19:00"
   }
  ],
  "last_closed": [
+  {
+   "coin": "bun",
+   "pnl": 1.6,
+   "reason": "time stop",
+   "at": "2026-12-22 11:35"
+  },
+  {
+   "coin": "INSTAR",
+   "pnl": -3.4,
+   "reason": "time stop",
+   "at": "2026-12-22 13:10"
+  },
   {
    "coin": "Pilly",
    "pnl": -7.87,
@@ -94,18 +148,6 @@
    "pnl": -7.92,
    "reason": "hard stop",
    "at": "2026-12-22 04:20"
-  },
-  {
-   "coin": "bun",
-   "pnl": 4.23,
-   "reason": "time stop",
-   "at": "2026-12-22 03:40"
-  },
-  {
-   "coin": "BANTHROPIC",
-   "pnl": 15.35,
-   "reason": "trailing stop",
-   "at": "2026-12-22 02:40"
   }
  ]
 }
