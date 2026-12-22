@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T07:42:33Z",
+ "updated": "2026-12-22T10:17:21Z",
  "trade_usd": 25.0,
- "closed_trades": 33,
+ "closed_trades": 34,
  "wins": 11,
- "net": -59.86,
+ "net": -67.73,
  "positions": [
   {
    "coin": "INSTAR",
@@ -14,7 +14,7 @@
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.0002787465748050436,
+   "peak": 0.000300631629925599,
    "stop_price": 0.00018273915964653412,
    "trail_price": null,
    "sell_by": "2026-12-22 13:15"
@@ -34,18 +34,18 @@
    "sell_by": "2026-12-22 11:30"
   },
   {
-   "coin": "Pilly",
-   "pool": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
-   "entry_price": 0.0009465485373379957,
-   "entry_at": "2026-12-22 04:20",
+   "coin": "Cheese",
+   "pool": "4ZWg3FrdWNQyR46yPdQ1oNavSC8jLNvj2rHD3BL6tbir",
+   "entry_price": 0.0006356697682488391,
+   "entry_at": "2026-12-22 10:00",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.0107,
+   "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.001674233946233591,
-   "stop_price": 0.0006625839761365969,
+   "peak": 0.0006876678178410822,
+   "stop_price": 0.00044496883777418733,
    "trail_price": null,
-   "sell_by": "2026-12-22 10:20"
+   "sell_by": "2026-12-22 16:00"
   },
   {
    "coin": "CLANKER",
@@ -56,13 +56,33 @@
    "took_half": false,
    "cost": 0.0059,
    "banked": 0.0,
-   "peak": 0.0005884065459263752,
+   "peak": 0.0008976730077198264,
    "stop_price": 0.0004022258213500061,
    "trail_price": null,
    "sell_by": "2026-12-22 13:35"
+  },
+  {
+   "coin": "RATTLE",
+   "pool": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
+   "entry_price": 0.00017881457615588102,
+   "entry_at": "2026-12-22 08:55",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0126,
+   "banked": 0.0,
+   "peak": 0.00017881457615588102,
+   "stop_price": 0.00012517020330911672,
+   "trail_price": null,
+   "sell_by": "2026-12-22 14:55"
   }
  ],
  "last_closed": [
+  {
+   "coin": "Pilly",
+   "pnl": -7.87,
+   "reason": "hard stop",
+   "at": "2026-12-22 10:05"
+  },
   {
    "coin": "TINFOIL",
    "pnl": -9.52,
@@ -86,12 +106,6 @@
    "pnl": 15.35,
    "reason": "trailing stop",
    "at": "2026-12-22 02:40"
-  },
-  {
-   "coin": "BANTHROPIC",
-   "pnl": -8.47,
-   "reason": "hard stop",
-   "at": "2026-12-22 01:50"
   }
  ]
 }
