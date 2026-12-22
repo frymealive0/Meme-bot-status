@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T19:25:37Z",
+ "updated": "2026-12-22T22:04:24Z",
  "trade_usd": 25.0,
- "closed_trades": 48,
+ "closed_trades": 51,
  "wins": 19,
- "net": 2.93,
+ "net": -20.54,
  "positions": [
   {
    "coin": "CLANKER",
@@ -14,38 +14,38 @@
    "took_half": false,
    "cost": 0.026,
    "banked": 0.0,
-   "peak": 0.0008397279252651309,
+   "peak": 0.000966497569167411,
    "stop_price": 0.0005668822345999411,
    "trail_price": null,
    "sell_by": "2026-12-23 00:25"
   },
   {
-   "coin": "Cheese",
-   "pool": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
-   "entry_price": 0.0006822799606548969,
-   "entry_at": "2026-12-22 16:40",
+   "coin": "Pilly",
+   "pool": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
+   "entry_price": 0.0004471991355603747,
+   "entry_at": "2026-12-22 21:55",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.0118,
+   "cost": 0.004,
    "banked": 0.0,
-   "peak": 0.0007978427648142679,
-   "stop_price": 0.00047759597245842784,
+   "peak": 0.000448145045256548,
+   "stop_price": 0.00031303939489226226,
    "trail_price": null,
-   "sell_by": "2026-12-22 22:40"
+   "sell_by": "2026-12-23 03:55"
   },
   {
    "coin": "SOLC",
    "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-   "entry_price": 0.002844578318462065,
-   "entry_at": "2026-12-22 16:25",
+   "entry_price": 0.0018806141289764444,
+   "entry_at": "2026-12-22 21:35",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.012,
+   "cost": 0.0027,
    "banked": 0.0,
-   "peak": 0.0030166910104515343,
-   "stop_price": 0.0019912048229234454,
+   "peak": 0.0021228991391124526,
+   "stop_price": 0.001316429890283511,
    "trail_price": null,
-   "sell_by": "2026-12-22 22:25"
+   "sell_by": "2026-12-23 03:35"
   },
   {
    "coin": "TA",
@@ -64,6 +64,24 @@
  ],
  "last_closed": [
   {
+   "coin": "SOLC",
+   "pnl": -7.92,
+   "reason": "hard stop",
+   "at": "2026-12-22 19:55"
+  },
+  {
+   "coin": "Cheese",
+   "pnl": -7.91,
+   "reason": "hard stop",
+   "at": "2026-12-22 20:55"
+  },
+  {
+   "coin": "Pilly",
+   "pnl": -7.64,
+   "reason": "hard stop",
+   "at": "2026-12-22 21:05"
+  },
+  {
    "coin": "YOKAI",
    "pnl": 17.51,
    "reason": "trailing stop",
@@ -74,24 +92,6 @@
    "pnl": -5.85,
    "reason": "time stop",
    "at": "2026-12-22 17:20"
-  },
-  {
-   "coin": "OBLIT",
-   "pnl": 23.56,
-   "reason": "trailing stop",
-   "at": "2026-12-22 17:25"
-  },
-  {
-   "coin": "CLANKER",
-   "pnl": 18.82,
-   "reason": "trailing stop",
-   "at": "2026-12-22 18:30"
-  },
-  {
-   "coin": "CLANKER",
-   "pnl": -5.55,
-   "reason": "time stop",
-   "at": "2026-12-22 17:00"
   }
  ]
 }
