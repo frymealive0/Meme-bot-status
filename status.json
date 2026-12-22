@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T01:36:26Z",
+ "updated": "2026-12-22T04:18:17Z",
  "trade_usd": 25.0,
- "closed_trades": 28,
- "wins": 9,
- "net": -53.53,
+ "closed_trades": 31,
+ "wins": 11,
+ "net": -42.42,
  "positions": [
   {
    "coin": "INSTAR",
@@ -28,41 +28,31 @@
    "took_half": false,
    "cost": 0.0303,
    "banked": 0.0,
-   "peak": 0.0006023753867228308,
+   "peak": 0.0006075132446763683,
    "stop_price": 0.00041832937751751367,
    "trail_price": null,
    "sell_by": "2026-12-22 07:15"
-  },
-  {
-   "coin": "BANTHROPIC",
-   "pool": "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt",
-   "entry_price": 0.0017299605799820227,
-   "entry_at": "2026-12-21 23:45",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.0284,
-   "banked": 0.0,
-   "peak": 0.002127032581336451,
-   "stop_price": 0.0012109724059874158,
-   "trail_price": null,
-   "sell_by": "2026-12-22 05:45"
-  },
-  {
-   "coin": "bun",
-   "pool": "9Sa4aiB1XG9gZzcTPTcMduvgg3guE53PbyJQSZ6oyT2V",
-   "entry_price": 0.0002941554576408456,
-   "entry_at": "2026-12-21 20:50",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.012,
-   "banked": 0.0,
-   "peak": 0.00038426358350774487,
-   "stop_price": 0.00020590882034859193,
-   "trail_price": null,
-   "sell_by": "2026-12-22 02:50"
   }
  ],
  "last_closed": [
+  {
+   "coin": "bun",
+   "pnl": 4.23,
+   "reason": "time stop",
+   "at": "2026-12-22 03:40"
+  },
+  {
+   "coin": "BANTHROPIC",
+   "pnl": 15.35,
+   "reason": "trailing stop",
+   "at": "2026-12-22 02:40"
+  },
+  {
+   "coin": "BANTHROPIC",
+   "pnl": -8.47,
+   "reason": "hard stop",
+   "at": "2026-12-22 01:50"
+  },
   {
    "coin": "SOLC",
    "pnl": -8.17,
@@ -74,24 +64,6 @@
    "pnl": -5.28,
    "reason": "time stop",
    "at": "2026-12-21 23:25"
-  },
-  {
-   "coin": "SOLC",
-   "pnl": 15.95,
-   "reason": "trailing stop",
-   "at": "2026-12-21 19:20"
-  },
-  {
-   "coin": "PARTY",
-   "pnl": -5.72,
-   "reason": "time stop",
-   "at": "2026-12-21 20:55"
-  },
-  {
-   "coin": "DMR",
-   "pnl": -1.05,
-   "reason": "time stop",
-   "at": "2026-12-21 19:45"
   }
  ]
 }
