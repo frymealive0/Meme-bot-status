@@ -1,10 +1,38 @@
 {
- "updated": "2026-12-23T01:36:27Z",
+ "updated": "2026-12-23T04:18:26Z",
  "trade_usd": 25.0,
- "closed_trades": 55,
+ "closed_trades": 56,
  "wins": 19,
- "net": -49.51,
+ "net": -52.06,
  "positions": [
+  {
+   "coin": "Cheese",
+   "pool": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
+   "entry_price": 0.000453814646125264,
+   "entry_at": "2026-12-23 01:30",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0179,
+   "banked": 0.0,
+   "peak": 0.0004862702779161152,
+   "stop_price": 0.00031767025228768476,
+   "trail_price": null,
+   "sell_by": "2026-12-23 07:30"
+  },
+  {
+   "coin": "OBLIT",
+   "pool": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
+   "entry_price": 0.00017405243512276993,
+   "entry_at": "2026-12-23 02:30",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0167,
+   "banked": 0.0,
+   "peak": 0.000239367234905503,
+   "stop_price": 0.00012183670458593894,
+   "trail_price": null,
+   "sell_by": "2026-12-23 08:30"
+  },
   {
    "coin": "TWO",
    "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
@@ -36,19 +64,39 @@
   {
    "coin": "SOLC",
    "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-   "entry_price": 0.0018806141289764444,
-   "entry_at": "2026-12-22 21:35",
+   "entry_price": 0.001958666986022858,
+   "entry_at": "2026-12-23 04:00",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.0027,
+   "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.0022405354695707045,
-   "stop_price": 0.001316429890283511,
+   "peak": 0.002036669251591196,
+   "stop_price": 0.0013710668902160005,
    "trail_price": null,
-   "sell_by": "2026-12-23 03:35"
+   "sell_by": "2026-12-23 10:00"
+  },
+  {
+   "coin": "Grinch",
+   "pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
+   "entry_price": 0.00047227390166904574,
+   "entry_at": "2026-12-23 02:30",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.012,
+   "banked": 0.0,
+   "peak": 0.0007544562719348001,
+   "stop_price": 0.000330591731168332,
+   "trail_price": null,
+   "sell_by": "2026-12-23 08:30"
   }
  ],
  "last_closed": [
+  {
+   "coin": "SOLC",
+   "pnl": -2.55,
+   "reason": "time stop",
+   "at": "2026-12-23 03:30"
+  },
   {
    "coin": "Grinch",
    "pnl": -7.98,
@@ -72,12 +120,6 @@
    "pnl": -5.06,
    "reason": "time stop",
    "at": "2026-12-23 00:40"
-  },
-  {
-   "coin": "SOLC",
-   "pnl": -7.92,
-   "reason": "hard stop",
-   "at": "2026-12-22 19:55"
   }
  ]
 }
