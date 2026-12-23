@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T07:41:52Z",
+ "updated": "2026-12-23T10:17:16Z",
  "trade_usd": 25.0,
- "closed_trades": 59,
- "wins": 21,
- "net": -44.12,
+ "closed_trades": 64,
+ "wins": 23,
+ "net": -40.54,
  "positions": [
   {
    "coin": "CLANKER",
@@ -14,24 +14,10 @@
    "took_half": false,
    "cost": 0.0201,
    "banked": 0.0,
-   "peak": 0.0005922963340733139,
+   "peak": 0.0006260399866270676,
    "stop_price": 0.000395844249525409,
    "trail_price": null,
    "sell_by": "2026-12-23 12:35"
-  },
-  {
-   "coin": "OBLIT",
-   "pool": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
-   "entry_price": 0.00017405243512276993,
-   "entry_at": "2026-12-23 02:30",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.0167,
-   "banked": 0.0,
-   "peak": 0.000239367234905503,
-   "stop_price": 0.00012183670458593894,
-   "trail_price": null,
-   "sell_by": "2026-12-23 08:30"
   },
   {
    "coin": "TWO",
@@ -42,7 +28,7 @@
    "took_half": false,
    "cost": 0.0109,
    "banked": 0.0,
-   "peak": 0.002018911642893845,
+   "peak": 0.002326608277342315,
    "stop_price": 0.0013606442938075575,
    "trail_price": null,
    "sell_by": "2026-12-23 10:55"
@@ -56,7 +42,7 @@
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.00014005856171858113,
+   "peak": 0.00019421550843094385,
    "stop_price": 9.369660331520802e-05,
    "trail_price": null,
    "sell_by": "2026-12-23 13:00"
@@ -64,62 +50,62 @@
   {
    "coin": "SOLC",
    "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-   "entry_price": 0.001958666986022858,
-   "entry_at": "2026-12-23 04:00",
+   "entry_price": 0.0023116716670340924,
+   "entry_at": "2026-12-23 10:05",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.012,
+   "cost": 0.0212,
    "banked": 0.0,
-   "peak": 0.002100120150866253,
-   "stop_price": 0.0013710668902160005,
+   "peak": 0.0023865361854068434,
+   "stop_price": 0.0016181701669238646,
    "trail_price": null,
-   "sell_by": "2026-12-23 10:00"
+   "sell_by": "2026-12-23 16:05"
   },
   {
-   "coin": "Grinch",
-   "pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
-   "entry_price": 0.00047227390166904574,
-   "entry_at": "2026-12-23 02:30",
+   "coin": "zANT",
+   "pool": "9zqyzo4jeWJhH4WbLi9yoq2KGiFLrqyVu261AXsKfM4m",
+   "entry_price": 7.695548786287923e-05,
+   "entry_at": "2026-12-23 09:30",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.012,
+   "cost": 0.0306,
    "banked": 0.0,
-   "peak": 0.0007544562719348001,
-   "stop_price": 0.000330591731168332,
+   "peak": 9.334252911415424e-05,
+   "stop_price": 5.3868841504015456e-05,
    "trail_price": null,
-   "sell_by": "2026-12-23 08:30"
+   "sell_by": "2026-12-23 15:30"
   }
  ],
  "last_closed": [
   {
-   "coin": "YOKAI",
-   "pnl": 6.2,
-   "reason": "time stop",
-   "at": "2026-12-23 04:20"
+   "coin": "20267",
+   "pnl": 17.09,
+   "reason": "trailing stop",
+   "at": "2026-12-23 09:05"
   },
   {
-   "coin": "TWO",
-   "pnl": -0.01,
-   "reason": "time stop",
-   "at": "2026-12-23 04:45"
-  },
-  {
-   "coin": "Cheese",
-   "pnl": 1.75,
-   "reason": "time stop",
-   "at": "2026-12-23 07:25"
-  },
-  {
-   "coin": "SOLC",
-   "pnl": -2.55,
-   "reason": "time stop",
-   "at": "2026-12-23 03:30"
+   "coin": "PRECIOUS",
+   "pnl": -8.07,
+   "reason": "hard stop",
+   "at": "2026-12-23 07:55"
   },
   {
    "coin": "Grinch",
-   "pnl": -7.98,
-   "reason": "hard stop",
-   "at": "2026-12-23 01:25"
+   "pnl": -4.98,
+   "reason": "time stop",
+   "at": "2026-12-23 08:25"
+  },
+  {
+   "coin": "SOLC",
+   "pnl": 1.85,
+   "reason": "time stop",
+   "at": "2026-12-23 09:55"
+  },
+  {
+   "coin": "OBLIT",
+   "pnl": -2.31,
+   "reason": "time stop",
+   "at": "2026-12-23 08:25"
   }
  ]
 }
