@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T19:24:37Z",
+ "updated": "2026-12-23T22:04:00Z",
  "trade_usd": 25.0,
- "closed_trades": 78,
+ "closed_trades": 80,
  "wins": 26,
- "net": -120.26,
+ "net": -136.57,
  "positions": [
   {
    "coin": "SOLC",
@@ -14,27 +14,53 @@
    "took_half": false,
    "cost": 0.0076,
    "banked": 0.0,
-   "peak": 0.0025320430875528906,
+   "peak": 0.0031272865909952063,
    "stop_price": 0.0013603556420823957,
    "trail_price": null,
    "sell_by": "2026-12-23 23:00"
   },
   {
-   "coin": "Grinch",
-   "pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
-   "entry_price": 0.0001965356084525533,
-   "entry_at": "2026-12-23 18:20",
+   "coin": "20267",
+   "pool": "Ggp7xz31wpVtz2fL74r6NMbWyDJtXkJvjLDdvjfFxMaA",
+   "entry_price": 0.00028340266979983136,
+   "entry_at": "2026-12-23 21:00",
    "remaining": 1.0,
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.00021692735291996772,
-   "stop_price": 0.00013757492591678731,
+   "peak": 0.00028719353629314226,
+   "stop_price": 0.00019838186885988193,
    "trail_price": null,
-   "sell_by": "2026-12-24 00:20"
+   "sell_by": "2026-12-24 03:00"
+  },
+  {
+   "coin": "ZSHIB",
+   "pool": "6ctZeeUB8NzDirtDt7VZtyUEFUvwAqXs5LQtj6ejuWpy",
+   "entry_price": 0.00018150723754276657,
+   "entry_at": "2026-12-23 21:45",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.026,
+   "banked": 0.0,
+   "peak": 0.00020778911018614414,
+   "stop_price": 0.00012705506627993659,
+   "trail_price": null,
+   "sell_by": "2026-12-24 03:45"
   }
  ],
  "last_closed": [
+  {
+   "coin": "ZSHIB",
+   "pnl": -8.39,
+   "reason": "hard stop",
+   "at": "2026-12-23 20:35"
+  },
+  {
+   "coin": "Grinch",
+   "pnl": -7.92,
+   "reason": "hard stop",
+   "at": "2026-12-23 20:05"
+  },
   {
    "coin": "Qavvi",
    "pnl": 3.34,
@@ -52,18 +78,6 @@
    "pnl": -7.92,
    "reason": "hard stop",
    "at": "2026-12-23 17:10"
-  },
-  {
-   "coin": "Pilly",
-   "pnl": -8.95,
-   "reason": "hard stop",
-   "at": "2026-12-23 16:40"
-  },
-  {
-   "coin": "PRECIOUS",
-   "pnl": -7.92,
-   "reason": "hard stop",
-   "at": "2026-12-23 14:40"
   }
  ]
 }
