@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T07:42:28Z",
+ "updated": "2026-12-24T10:17:53Z",
  "trade_usd": 25.0,
- "closed_trades": 88,
+ "closed_trades": 89,
  "wins": 29,
- "net": -135.43,
+ "net": -143.47,
  "positions": [
   {
    "coin": "Pilly",
@@ -14,7 +14,7 @@
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.0005512333850128847,
+   "peak": 0.0007106956130214737,
    "stop_price": 0.00035783417734861395,
    "trail_price": null,
    "sell_by": "2026-12-24 11:50"
@@ -28,7 +28,7 @@
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.0035506487559710405,
+   "peak": 0.0035660077301178377,
    "stop_price": 0.0023523829121827313,
    "trail_price": null,
    "sell_by": "2026-12-24 13:10"
@@ -42,7 +42,7 @@
    "took_half": false,
    "cost": 0.0155,
    "banked": 0.0,
-   "peak": 0.00018560409744782574,
+   "peak": 0.00023608785166720923,
    "stop_price": 9.109648951886843e-05,
    "trail_price": null,
    "sell_by": "2026-12-24 10:35"
@@ -66,31 +66,23 @@
    "pool": "4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv",
    "entry_price": 0.00015705866608512555,
    "entry_at": "2026-12-24 04:05",
-   "remaining": 1.0,
-   "took_half": false,
+   "remaining": 0.5,
+   "took_half": true,
    "cost": 0.0236,
-   "banked": 0.0,
-   "peak": 0.0002072297863503471,
+   "banked": 23.8472,
+   "peak": 0.00031603640796126374,
    "stop_price": 0.00010994106625958787,
-   "trail_price": null,
+   "trail_price": 0.0002370273059709478,
    "sell_by": "2026-12-24 10:05"
-  },
-  {
-   "coin": "QBTC",
-   "pool": "HvwXn2n8C97TPLGG7yeEKS69fnRG6Lem6GNGvDs738vi",
-   "entry_price": 0.0001986903027977844,
-   "entry_at": "2026-12-24 04:25",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.012,
-   "banked": 0.0,
-   "peak": 0.0002628280038210203,
-   "stop_price": 0.00013908321195844905,
-   "trail_price": null,
-   "sell_by": "2026-12-24 10:25"
   }
  ],
  "last_closed": [
+  {
+   "coin": "QBTC",
+   "pnl": -8.04,
+   "reason": "hard stop",
+   "at": "2026-12-24 08:50"
+  },
   {
    "coin": "PLAY",
    "pnl": -7.7,
@@ -114,12 +106,6 @@
    "pnl": -1.74,
    "reason": "time stop",
    "at": "2026-12-24 05:30"
-  },
-  {
-   "coin": "Qavvi",
-   "pnl": -7.64,
-   "reason": "hard stop",
-   "at": "2026-12-24 02:35"
   }
  ]
 }
