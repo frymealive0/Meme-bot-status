@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T16:15:18Z",
+ "updated": "2026-12-24T19:19:36Z",
  "trade_usd": 25.0,
- "closed_trades": 98,
- "wins": 32,
- "net": -140.92,
+ "closed_trades": 101,
+ "wins": 33,
+ "net": -140.07,
  "positions": [
   {
    "coin": "Pilly",
@@ -14,7 +14,7 @@
    "took_half": false,
    "cost": 0.0059,
    "banked": 0.0,
-   "peak": 0.000796356794875188,
+   "peak": 0.0010435450715114904,
    "stop_price": 0.00045709015397681145,
    "trail_price": null,
    "sell_by": "2026-12-24 21:10"
@@ -22,16 +22,16 @@
   {
    "coin": "Cheese",
    "pool": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
-   "entry_price": 0.00047679326009101214,
-   "entry_at": "2026-12-24 10:35",
+   "entry_price": 0.0004579992272461464,
+   "entry_at": "2026-12-24 18:50",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.0057,
+   "cost": 0.0179,
    "banked": 0.0,
-   "peak": 0.00047679326009101214,
-   "stop_price": 0.00033375528206370847,
+   "peak": 0.0005083230461290999,
+   "stop_price": 0.00032059945907230244,
    "trail_price": null,
-   "sell_by": "2026-12-24 16:35"
+   "sell_by": "2026-12-25 00:50"
   },
   {
    "coin": "SOLC",
@@ -48,20 +48,6 @@
    "sell_by": "2026-12-24 21:35"
   },
   {
-   "coin": "Grinch",
-   "pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
-   "entry_price": 0.00018444472037065462,
-   "entry_at": "2026-12-24 11:35",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.0029,
-   "banked": 0.0,
-   "peak": 0.0002281549213068256,
-   "stop_price": 0.00012911130425945824,
-   "trail_price": null,
-   "sell_by": "2026-12-24 17:35"
-  },
-  {
    "coin": "PLAY",
    "pool": "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS",
    "entry_price": 0.0002809254231917015,
@@ -70,27 +56,73 @@
    "took_half": false,
    "cost": 0.0115,
    "banked": 0.0,
-   "peak": 0.00034720147608630146,
+   "peak": 0.00038670300089451505,
    "stop_price": 0.000196647796234191,
    "trail_price": null,
    "sell_by": "2026-12-24 21:05"
   },
   {
-   "coin": "NOVA",
-   "pool": "4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv",
-   "entry_price": 0.0002630588052102376,
-   "entry_at": "2026-12-24 12:15",
+   "coin": "QSOLC",
+   "pool": "9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV",
+   "entry_price": 0.000490423535477026,
+   "entry_at": "2026-12-24 18:50",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.0311,
+   "cost": 0.023,
    "banked": 0.0,
-   "peak": 0.0002630588052102376,
-   "stop_price": 0.00018414116364716632,
+   "peak": 0.0005842119377101245,
+   "stop_price": 0.0003432964748339182,
    "trail_price": null,
-   "sell_by": "2026-12-24 18:15"
+   "sell_by": "2026-12-25 00:50"
+  },
+  {
+   "coin": "ZECT",
+   "pool": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
+   "entry_price": 0.0003144726561311304,
+   "entry_at": "2026-12-24 18:05",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.012,
+   "banked": 0.0,
+   "peak": 0.0004969712708612176,
+   "stop_price": 0.00022013085929179125,
+   "trail_price": null,
+   "sell_by": "2026-12-25 00:05"
+  },
+  {
+   "coin": "KEKIUS",
+   "pool": "DFt28PMD2Baa6BJ4zAXzQjuYU7nb1fBm4QG2foNmPnFJ",
+   "entry_price": 0.0011241684359319197,
+   "entry_at": "2026-12-24 18:10",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.012,
+   "banked": 0.0,
+   "peak": 0.0011706629530035381,
+   "stop_price": 0.0007869179051523437,
+   "trail_price": null,
+   "sell_by": "2026-12-25 00:10"
   }
  ],
  "last_closed": [
+  {
+   "coin": "NOVA",
+   "pnl": -1.93,
+   "reason": "time stop",
+   "at": "2026-12-24 18:45"
+  },
+  {
+   "coin": "Grinch",
+   "pnl": 6.48,
+   "reason": "time stop",
+   "at": "2026-12-24 17:30"
+  },
+  {
+   "coin": "Cheese",
+   "pnl": -3.7,
+   "reason": "time stop",
+   "at": "2026-12-24 16:30"
+  },
   {
    "coin": "ZECT",
    "pnl": -7.92,
@@ -102,24 +134,6 @@
    "pnl": -10.41,
    "reason": "hard stop",
    "at": "2026-12-24 15:40"
-  },
-  {
-   "coin": "JUNE",
-   "pnl": -7.92,
-   "reason": "hard stop",
-   "at": "2026-12-24 14:50"
-  },
-  {
-   "coin": "QBTC",
-   "pnl": 19.8,
-   "reason": "trailing stop",
-   "at": "2026-12-24 12:05"
-  },
-  {
-   "coin": "NOVA",
-   "pnl": 20.01,
-   "reason": "time stop",
-   "at": "2026-12-24 10:25"
   }
  ]
 }
