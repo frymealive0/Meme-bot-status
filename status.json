@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T01:36:34Z",
+ "updated": "2026-12-24T04:21:19Z",
  "trade_usd": 25.0,
- "closed_trades": 81,
- "wins": 27,
- "net": -123.98,
+ "closed_trades": 84,
+ "wins": 28,
+ "net": -131.8,
  "positions": [
   {
    "coin": "Pilly",
@@ -48,49 +48,39 @@
    "sell_by": "2026-12-24 07:05"
   },
   {
-   "coin": "20267",
-   "pool": "Ggp7xz31wpVtz2fL74r6NMbWyDJtXkJvjLDdvjfFxMaA",
-   "entry_price": 0.00028340266979983136,
-   "entry_at": "2026-12-23 21:00",
+   "coin": "NOVA",
+   "pool": "4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv",
+   "entry_price": 0.00015705866608512555,
+   "entry_at": "2026-12-24 04:05",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.012,
+   "cost": 0.0236,
    "banked": 0.0,
-   "peak": 0.0004002012109364874,
-   "stop_price": 0.00019838186885988193,
+   "peak": 0.000172707018769026,
+   "stop_price": 0.00010994106625958787,
    "trail_price": null,
-   "sell_by": "2026-12-24 03:00"
-  },
-  {
-   "coin": "ZSHIB",
-   "pool": "6ctZeeUB8NzDirtDt7VZtyUEFUvwAqXs5LQtj6ejuWpy",
-   "entry_price": 0.00018150723754276657,
-   "entry_at": "2026-12-23 21:45",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.026,
-   "banked": 0.0,
-   "peak": 0.00020867210742325264,
-   "stop_price": 0.00012705506627993659,
-   "trail_price": null,
-   "sell_by": "2026-12-24 03:45"
-  },
-  {
-   "coin": "Qavvi",
-   "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
-   "entry_price": 0.0005632236092277368,
-   "entry_at": "2026-12-24 01:00",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.004,
-   "banked": 0.0,
-   "peak": 0.0005993820314937239,
-   "stop_price": 0.0003942565264594157,
-   "trail_price": null,
-   "sell_by": "2026-12-24 07:00"
+   "sell_by": "2026-12-24 10:05"
   }
  ],
  "last_closed": [
+  {
+   "coin": "Qavvi",
+   "pnl": -7.64,
+   "reason": "hard stop",
+   "at": "2026-12-24 02:35"
+  },
+  {
+   "coin": "ZSHIB",
+   "pnl": -0.63,
+   "reason": "time stop",
+   "at": "2026-12-24 04:05"
+  },
+  {
+   "coin": "20267",
+   "pnl": 0.45,
+   "reason": "time stop",
+   "at": "2026-12-24 02:55"
+  },
   {
    "coin": "SOLC",
    "pnl": 12.59,
@@ -102,24 +92,6 @@
    "pnl": -8.39,
    "reason": "hard stop",
    "at": "2026-12-23 20:35"
-  },
-  {
-   "coin": "Grinch",
-   "pnl": -7.92,
-   "reason": "hard stop",
-   "at": "2026-12-23 20:05"
-  },
-  {
-   "coin": "Qavvi",
-   "pnl": 3.34,
-   "reason": "time stop",
-   "at": "2026-12-23 18:50"
-  },
-  {
-   "coin": "ROBO",
-   "pnl": -9.51,
-   "reason": "hard stop",
-   "at": "2026-12-23 18:45"
   }
  ]
 }
