@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T01:35:34Z",
+ "updated": "2026-12-25T04:23:12Z",
  "trade_usd": 25.0,
- "closed_trades": 109,
- "wins": 36,
- "net": -145.95,
+ "closed_trades": 114,
+ "wins": 39,
+ "net": -151.39,
  "positions": [
   {
    "coin": "Pilly",
@@ -18,6 +18,20 @@
    "stop_price": 0.000803751433683437,
    "trail_price": null,
    "sell_by": "2026-12-25 05:50"
+  },
+  {
+   "coin": "Cheese",
+   "pool": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
+   "entry_price": 0.00043664252628294756,
+   "entry_at": "2026-12-25 01:30",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0025,
+   "banked": 0.0,
+   "peak": 0.0004549751498742664,
+   "stop_price": 0.0003056497683980633,
+   "trail_price": null,
+   "sell_by": "2026-12-25 07:30"
   },
   {
    "coin": "SOLC",
@@ -36,104 +50,76 @@
   {
    "coin": "Grinch",
    "pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
-   "entry_price": 0.00020476296058116443,
-   "entry_at": "2026-12-24 20:30",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.0145,
-   "banked": 0.0,
-   "peak": 0.00023609904394552816,
-   "stop_price": 0.0001433340724068151,
-   "trail_price": null,
-   "sell_by": "2026-12-25 02:30"
-  },
-  {
-   "coin": "Qavvi",
-   "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
-   "entry_price": 0.0003867525309795453,
-   "entry_at": "2026-12-24 20:45",
+   "entry_price": 0.00025431970269352747,
+   "entry_at": "2026-12-25 04:10",
    "remaining": 1.0,
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.0006000454071080577,
-   "stop_price": 0.0002707267716856817,
+   "peak": 0.0002587940828359461,
+   "stop_price": 0.00017802379188546923,
    "trail_price": null,
-   "sell_by": "2026-12-25 02:45"
-  },
-  {
-   "coin": "PLAY",
-   "pool": "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS",
-   "entry_price": 0.0003432865487916791,
-   "entry_at": "2026-12-24 22:05",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.0113,
-   "banked": 0.0,
-   "peak": 0.00046987738467596643,
-   "stop_price": 0.00024030058415417535,
-   "trail_price": null,
-   "sell_by": "2026-12-25 04:05"
-  },
-  {
-   "coin": "ZECT",
-   "pool": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
-   "entry_price": 0.0003450833187348837,
-   "entry_at": "2026-12-24 23:30",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.012,
-   "banked": 0.0,
-   "peak": 0.00035744318499503463,
-   "stop_price": 0.00024155832311441856,
-   "trail_price": null,
-   "sell_by": "2026-12-25 05:30"
+   "sell_by": "2026-12-25 10:10"
   },
   {
    "coin": "PARTY",
    "pool": "FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i",
-   "entry_price": 0.0002910416738337005,
-   "entry_at": "2026-12-24 19:30",
+   "entry_price": 0.0003376726357019257,
+   "entry_at": "2026-12-25 02:20",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.003,
+   "cost": 0.017,
    "banked": 0.0,
-   "peak": 0.00037780304238885264,
-   "stop_price": 0.00020372917168359035,
+   "peak": 0.00034658872397077314,
+   "stop_price": 0.00023637084499134796,
    "trail_price": null,
-   "sell_by": "2026-12-25 01:30"
+   "sell_by": "2026-12-25 08:20"
+  },
+  {
+   "coin": "KEKIUS",
+   "pool": "D82CFwxYFnNSMwMpnamtXm6T2Uw3NGx7N4ZX9oF3M3nF",
+   "entry_price": 0.00022513737960324902,
+   "entry_at": "2026-12-25 02:45",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.012,
+   "banked": 0.0,
+   "peak": 0.00023559186527096393,
+   "stop_price": 0.0001575961657222743,
+   "trail_price": null,
+   "sell_by": "2026-12-25 08:45"
   }
  ],
  "last_closed": [
   {
-   "coin": "DOUGH",
-   "pnl": -2.03,
+   "coin": "PARTY",
+   "pnl": 1.51,
    "reason": "time stop",
-   "at": "2026-12-25 01:15"
-  },
-  {
-   "coin": "Cheese",
-   "pnl": -4.24,
-   "reason": "time stop",
-   "at": "2026-12-25 00:45"
-  },
-  {
-   "coin": "KEKIUS",
-   "pnl": -10.11,
-   "reason": "hard stop",
-   "at": "2026-12-24 20:20"
+   "at": "2026-12-25 01:35"
   },
   {
    "coin": "ZECT",
-   "pnl": -8.16,
+   "pnl": -7.92,
    "reason": "hard stop",
-   "at": "2026-12-24 21:15"
+   "at": "2026-12-25 03:00"
   },
   {
-   "coin": "QSOLC",
-   "pnl": 17.82,
-   "reason": "trailing stop",
-   "at": "2026-12-24 20:20"
+   "coin": "PLAY",
+   "pnl": 0.06,
+   "reason": "time stop",
+   "at": "2026-12-25 04:10"
+  },
+  {
+   "coin": "Qavvi",
+   "pnl": 3.18,
+   "reason": "time stop",
+   "at": "2026-12-25 02:40"
+  },
+  {
+   "coin": "Grinch",
+   "pnl": -2.27,
+   "reason": "time stop",
+   "at": "2026-12-25 02:30"
   }
  ]
 }
