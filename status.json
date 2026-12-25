@@ -1,10 +1,24 @@
 {
- "updated": "2026-12-25T07:42:46Z",
+ "updated": "2026-12-25T10:14:37Z",
  "trade_usd": 25.0,
- "closed_trades": 119,
+ "closed_trades": 121,
  "wins": 39,
- "net": -180.78,
+ "net": -195.15,
  "positions": [
+  {
+   "coin": "Grinch",
+   "pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
+   "entry_price": 0.00018959470678005727,
+   "entry_at": "2026-12-25 08:00",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0052,
+   "banked": 0.0,
+   "peak": 0.0001917406430576444,
+   "stop_price": 0.00013271629474604008,
+   "trail_price": null,
+   "sell_by": "2026-12-25 14:00"
+  },
   {
    "coin": "Qavvi",
    "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
@@ -34,21 +48,33 @@
    "sell_by": "2026-12-25 11:50"
   },
   {
-   "coin": "PARTY",
-   "pool": "FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i",
-   "entry_price": 0.0003376726357019257,
-   "entry_at": "2026-12-25 02:20",
+   "coin": "ZECT",
+   "pool": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
+   "entry_price": 0.00045978850251136096,
+   "entry_at": "2026-12-25 09:20",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.017,
+   "cost": 0.023,
    "banked": 0.0,
-   "peak": 0.00034658872397077314,
-   "stop_price": 0.00023637084499134796,
+   "peak": 0.0005926464907641551,
+   "stop_price": 0.0003218519517579527,
    "trail_price": null,
-   "sell_by": "2026-12-25 08:20"
+   "sell_by": "2026-12-25 15:20"
   }
  ],
  "last_closed": [
+  {
+   "coin": "JESUS",
+   "pnl": -7.92,
+   "reason": "hard stop",
+   "at": "2026-12-25 09:15"
+  },
+  {
+   "coin": "PARTY",
+   "pnl": -6.45,
+   "reason": "time stop",
+   "at": "2026-12-25 09:10"
+  },
   {
    "coin": "KEKIUS",
    "pnl": -8.65,
@@ -66,18 +92,6 @@
    "pnl": -5.65,
    "reason": "time stop",
    "at": "2026-12-25 04:55"
-  },
-  {
-   "coin": "Cheese",
-   "pnl": -4.96,
-   "reason": "time stop",
-   "at": "2026-12-25 07:25"
-  },
-  {
-   "coin": "Pilly",
-   "pnl": -2.21,
-   "reason": "time stop",
-   "at": "2026-12-25 05:45"
   }
  ]
 }
