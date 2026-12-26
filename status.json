@@ -1,10 +1,38 @@
 {
- "updated": "2026-12-26T07:32:53Z",
+ "updated": "2026-12-26T10:03:13Z",
  "trade_usd": 25.0,
  "closed_trades": 143,
  "wins": 40,
  "net": -345.79,
  "positions": [
+  {
+   "coin": "Pilly",
+   "pool": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
+   "entry_price": 0.0007561304641159338,
+   "entry_at": "2026-12-26 09:10",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.012,
+   "banked": 0.0,
+   "peak": 0.0007908286922567049,
+   "stop_price": 0.0005292913248811536,
+   "trail_price": null,
+   "sell_by": "2026-12-26 15:10"
+  },
+  {
+   "coin": "Qavvi",
+   "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+   "entry_price": 0.0002520920254549816,
+   "entry_at": "2026-12-26 09:15",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0046,
+   "banked": 0.0,
+   "peak": 0.00027378206079245134,
+   "stop_price": 0.0001764644178184871,
+   "trail_price": null,
+   "sell_by": "2026-12-26 15:15"
+  },
   {
    "coin": "SOLC",
    "pool": "DoDVVWc1V2DfimaYzFwrVcRpixrACC17zC2XzUEsvfJN",
@@ -14,7 +42,7 @@
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.0014348854752361958,
+   "peak": 0.0014594404872843348,
    "stop_price": 0.0009559030091316794,
    "trail_price": null,
    "sell_by": "2026-12-26 10:55"
@@ -32,6 +60,34 @@
    "stop_price": 0.00015618592859766066,
    "trail_price": null,
    "sell_by": "2026-12-26 11:05"
+  },
+  {
+   "coin": "TAPP",
+   "pool": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
+   "entry_price": 0.0008449653306536476,
+   "entry_at": "2026-12-26 07:40",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0186,
+   "banked": 0.0,
+   "peak": 0.0010151517068776542,
+   "stop_price": 0.0005914757314575533,
+   "trail_price": null,
+   "sell_by": "2026-12-26 13:40"
+  },
+  {
+   "coin": "INSTAR",
+   "pool": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
+   "entry_price": 0.000441406881766762,
+   "entry_at": "2026-12-26 09:35",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.02,
+   "banked": 0.0,
+   "peak": 0.0004561619478275346,
+   "stop_price": 0.0003089848172367334,
+   "trail_price": null,
+   "sell_by": "2026-12-26 15:35"
   }
  ],
  "last_closed": [
