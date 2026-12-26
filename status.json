@@ -1,10 +1,24 @@
 {
- "updated": "2026-12-26T16:00:41Z",
+ "updated": "2026-12-26T19:13:06Z",
  "trade_usd": 25.0,
- "closed_trades": 151,
+ "closed_trades": 152,
  "wins": 43,
- "net": -364.38,
+ "net": -367.25,
  "positions": [
+  {
+   "coin": "Pilly",
+   "pool": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
+   "entry_price": 0.000765575171704881,
+   "entry_at": "2026-12-26 17:50",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.012,
+   "banked": 0.0,
+   "peak": 0.0010085273475604175,
+   "stop_price": 0.0005359026201934167,
+   "trail_price": null,
+   "sell_by": "2026-12-26 23:50"
+  },
   {
    "coin": "SOLC",
    "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
@@ -22,19 +36,39 @@
   {
    "coin": "HELP",
    "pool": "HtZPyCXWLnoMGpN4Fn18bBxivGeD99xSvwVHdqvHcQ44",
-   "entry_price": 0.0014506366788809286,
-   "entry_at": "2026-12-26 11:35",
+   "entry_price": 0.0013420421082717007,
+   "entry_at": "2026-12-26 17:45",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.0258,
+   "cost": 0.0169,
    "banked": 0.0,
-   "peak": 0.0016581758149934011,
-   "stop_price": 0.00101544567521665,
+   "peak": 0.0016175624152335454,
+   "stop_price": 0.0009394294757901904,
    "trail_price": null,
-   "sell_by": "2026-12-26 17:35"
+   "sell_by": "2026-12-26 23:45"
+  },
+  {
+   "coin": "HELP",
+   "pool": "2qo53CVRAGz2ZQkgY78FHNitURpBg1rwMcQYkPhuxfNy",
+   "entry_price": 0.0016501991303224395,
+   "entry_at": "2026-12-26 16:10",
+   "remaining": 0.5,
+   "took_half": true,
+   "cost": 0.012,
+   "banked": 24.4071,
+   "peak": 0.0048826961007771156,
+   "stop_price": 0.0011551393912257076,
+   "trail_price": 0.003662022075582837,
+   "sell_by": "2026-12-26 22:10"
   }
  ],
  "last_closed": [
+  {
+   "coin": "HELP",
+   "pnl": -2.87,
+   "reason": "time stop",
+   "at": "2026-12-26 17:30"
+  },
   {
    "coin": "ARRAKEEN",
    "pnl": -7.59,
@@ -58,12 +92,6 @@
    "pnl": 0.93,
    "reason": "time stop",
    "at": "2026-12-26 15:10"
-  },
-  {
-   "coin": "Pilly",
-   "pnl": 0.22,
-   "reason": "time stop",
-   "at": "2026-12-26 15:05"
   }
  ]
 }
