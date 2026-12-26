@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T19:13:06Z",
+ "updated": "2026-12-26T22:00:35Z",
  "trade_usd": 25.0,
- "closed_trades": 152,
+ "closed_trades": 154,
  "wins": 43,
- "net": -367.25,
+ "net": -378.27,
  "positions": [
   {
    "coin": "Pilly",
@@ -14,24 +14,10 @@
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.0010085273475604175,
+   "peak": 0.0010266047941504307,
    "stop_price": 0.0005359026201934167,
    "trail_price": null,
    "sell_by": "2026-12-26 23:50"
-  },
-  {
-   "coin": "SOLC",
-   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-   "entry_price": 0.001445193998600003,
-   "entry_at": "2026-12-26 13:55",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.0142,
-   "banked": 0.0,
-   "peak": 0.0016147651963252059,
-   "stop_price": 0.0010116357990200022,
-   "trail_price": null,
-   "sell_by": "2026-12-26 19:55"
   },
   {
    "coin": "HELP",
@@ -56,13 +42,25 @@
    "took_half": true,
    "cost": 0.012,
    "banked": 24.4071,
-   "peak": 0.0048826961007771156,
+   "peak": 0.006029327072554677,
    "stop_price": 0.0011551393912257076,
-   "trail_price": 0.003662022075582837,
+   "trail_price": 0.004521995304416007,
    "sell_by": "2026-12-26 22:10"
   }
  ],
  "last_closed": [
+  {
+   "coin": "20267",
+   "pnl": -7.83,
+   "reason": "hard stop",
+   "at": "2026-12-26 20:10"
+  },
+  {
+   "coin": "SOLC",
+   "pnl": -3.19,
+   "reason": "time stop",
+   "at": "2026-12-26 19:50"
+  },
   {
    "coin": "HELP",
    "pnl": -2.87,
@@ -80,18 +78,6 @@
    "pnl": -2.97,
    "reason": "time stop",
    "at": "2026-12-26 15:35"
-  },
-  {
-   "coin": "TAPP",
-   "pnl": 2.64,
-   "reason": "time stop",
-   "at": "2026-12-26 13:35"
-  },
-  {
-   "coin": "Qavvi",
-   "pnl": 0.93,
-   "reason": "time stop",
-   "at": "2026-12-26 15:10"
   }
  ]
 }
