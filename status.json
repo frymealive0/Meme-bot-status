@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T07:33:29Z",
+ "updated": "2026-12-27T10:05:20Z",
  "trade_usd": 25.0,
- "closed_trades": 160,
+ "closed_trades": 163,
  "wins": 48,
- "net": -330.73,
+ "net": -340.96,
  "positions": [
   {
    "coin": "Qavvi",
@@ -14,24 +14,10 @@
    "took_half": false,
    "cost": 0.0152,
    "banked": 0.0,
-   "peak": 0.00020831536628619106,
+   "peak": 0.00022726525157113148,
    "stop_price": 0.00014383202514553975,
    "trail_price": null,
    "sell_by": "2026-12-27 13:15"
-  },
-  {
-   "coin": "HELP",
-   "pool": "HtZPyCXWLnoMGpN4Fn18bBxivGeD99xSvwVHdqvHcQ44",
-   "entry_price": 0.0015222927849592761,
-   "entry_at": "2026-12-27 01:35",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.0067,
-   "banked": 0.0,
-   "peak": 0.0015892595357389246,
-   "stop_price": 0.0010656049494714931,
-   "trail_price": null,
-   "sell_by": "2026-12-27 07:35"
   },
   {
    "coin": "FCR",
@@ -48,32 +34,46 @@
    "sell_by": "2026-12-27 12:05"
   },
   {
-   "coin": "20267",
-   "pool": "Ggp7xz31wpVtz2fL74r6NMbWyDJtXkJvjLDdvjfFxMaA",
-   "entry_price": 0.0002023470302489986,
-   "entry_at": "2026-12-27 02:10",
+   "coin": "TAPP",
+   "pool": "7DeX2UA4fMndc2J4ycDPxGKCJCDwejHM7hhEDyh9aosV",
+   "entry_price": 0.00036654753107015226,
+   "entry_at": "2026-12-27 08:35",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.0118,
+   "cost": 0.0261,
    "banked": 0.0,
-   "peak": 0.00021192649343328168,
-   "stop_price": 0.00014164292117429901,
+   "peak": 0.00037450293472450713,
+   "stop_price": 0.00025658327174910657,
    "trail_price": null,
-   "sell_by": "2026-12-27 08:10"
+   "sell_by": "2026-12-27 14:35"
   },
   {
-   "coin": "SOLC",
-   "pool": "DoDVVWc1V2DfimaYzFwrVcRpixrACC17zC2XzUEsvfJN",
-   "entry_price": 0.0013156081421736915,
-   "entry_at": "2026-12-26 22:45",
+   "coin": "20267",
+   "pool": "Ggp7xz31wpVtz2fL74r6NMbWyDJtXkJvjLDdvjfFxMaA",
+   "entry_price": 0.0002189810767487088,
+   "entry_at": "2026-12-27 09:20",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.0225,
+   "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.001421156514906625,
-   "stop_price": 0.000920925699521584,
+   "peak": 0.0002189810767487088,
+   "stop_price": 0.00015328675372409614,
    "trail_price": null,
-   "sell_by": "2026-12-27 04:45"
+   "sell_by": "2026-12-27 15:20"
+  },
+  {
+   "coin": "TINFOIL",
+   "pool": "4GVHSD4mT92qZCEe1YaJNYQBmRn65Mzyu6zGBDCyckNP",
+   "entry_price": 0.0006178315149377269,
+   "entry_at": "2026-12-27 09:30",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0112,
+   "banked": 0.0,
+   "peak": 0.000624162700099045,
+   "stop_price": 0.0004324820604564088,
+   "trail_price": null,
+   "sell_by": "2026-12-27 15:30"
   },
   {
    "coin": "UGR",
@@ -84,13 +84,59 @@
    "took_half": false,
    "cost": 0.0065,
    "banked": 0.0,
-   "peak": 0.6205563538585467,
+   "peak": 0.6567566138573818,
    "stop_price": 0.4275149863036658,
    "trail_price": null,
    "sell_by": "2026-12-27 13:00"
+  },
+  {
+   "coin": "SOLC",
+   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+   "entry_price": 0.0012259102075454478,
+   "entry_at": "2026-12-27 09:55",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0044,
+   "banked": 0.0,
+   "peak": 0.0012420403393355458,
+   "stop_price": 0.0008581371452818134,
+   "trail_price": null,
+   "sell_by": "2026-12-27 15:55"
+  },
+  {
+   "coin": "INSTAR",
+   "pool": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
+   "entry_price": 0.00043476923971338017,
+   "entry_at": "2026-12-27 09:50",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0094,
+   "banked": 0.0,
+   "peak": 0.00043476923971338017,
+   "stop_price": 0.0003043384677993661,
+   "trail_price": null,
+   "sell_by": "2026-12-27 15:50"
   }
  ],
  "last_closed": [
+  {
+   "coin": "SOLC",
+   "pnl": -2.26,
+   "reason": "time stop",
+   "at": "2026-12-27 08:25"
+  },
+  {
+   "coin": "20267",
+   "pnl": -2.8,
+   "reason": "time stop",
+   "at": "2026-12-27 08:35"
+  },
+  {
+   "coin": "HELP",
+   "pnl": -5.17,
+   "reason": "time stop",
+   "at": "2026-12-27 07:30"
+  },
   {
    "coin": "Qavvi",
    "pnl": 1.58,
@@ -102,24 +148,6 @@
    "pnl": 2.84,
    "reason": "time stop",
    "at": "2026-12-27 05:50"
-  },
-  {
-   "coin": "ZANT",
-   "pnl": -7.92,
-   "reason": "hard stop",
-   "at": "2026-12-26 23:35"
-  },
-  {
-   "coin": "HELP",
-   "pnl": 43.8,
-   "reason": "time stop",
-   "at": "2026-12-26 22:05"
-  },
-  {
-   "coin": "HELP",
-   "pnl": 2.1,
-   "reason": "time stop",
-   "at": "2026-12-26 23:40"
   }
  ]
 }
