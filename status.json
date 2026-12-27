@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T13:21:30Z",
+ "updated": "2026-12-27T16:00:20Z",
  "trade_usd": 25.0,
- "closed_trades": 166,
- "wins": 50,
- "net": -336.87,
+ "closed_trades": 169,
+ "wins": 51,
+ "net": -343.76,
  "positions": [
   {
    "coin": "Pilly",
@@ -20,6 +20,20 @@
    "sell_by": "2026-12-27 16:05"
   },
   {
+   "coin": "Qavvi",
+   "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+   "entry_price": 0.0003030957360576796,
+   "entry_at": "2026-12-27 13:25",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.023,
+   "banked": 0.0,
+   "peak": 0.0003030957360576796,
+   "stop_price": 0.00021216701524037572,
+   "trail_price": null,
+   "sell_by": "2026-12-27 19:25"
+  },
+  {
    "coin": "HELP",
    "pool": "HtZPyCXWLnoMGpN4Fn18bBxivGeD99xSvwVHdqvHcQ44",
    "entry_price": 0.001455343097938207,
@@ -34,20 +48,6 @@
    "sell_by": "2026-12-27 16:30"
   },
   {
-   "coin": "TAPP",
-   "pool": "7DeX2UA4fMndc2J4ycDPxGKCJCDwejHM7hhEDyh9aosV",
-   "entry_price": 0.00036654753107015226,
-   "entry_at": "2026-12-27 08:35",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.0261,
-   "banked": 0.0,
-   "peak": 0.00037450293472450713,
-   "stop_price": 0.00025658327174910657,
-   "trail_price": null,
-   "sell_by": "2026-12-27 14:35"
-  },
-  {
    "coin": "20267",
    "pool": "Ggp7xz31wpVtz2fL74r6NMbWyDJtXkJvjLDdvjfFxMaA",
    "entry_price": 0.0002189810767487088,
@@ -56,38 +56,38 @@
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.0002189810767487088,
+   "peak": 0.00022021173290524953,
    "stop_price": 0.00015328675372409614,
    "trail_price": null,
    "sell_by": "2026-12-27 15:20"
   },
   {
-   "coin": "TINFOIL",
-   "pool": "4GVHSD4mT92qZCEe1YaJNYQBmRn65Mzyu6zGBDCyckNP",
-   "entry_price": 0.0006178315149377269,
-   "entry_at": "2026-12-27 09:30",
+   "coin": "UGR",
+   "pool": "Ai7872WYd1pKi636EWKpHUibM6cfWK9vvBN9WVA7ireP",
+   "entry_price": 0.6967524583169364,
+   "entry_at": "2026-12-27 14:30",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.0112,
+   "cost": 0.0074,
    "banked": 0.0,
-   "peak": 0.0006319754976042419,
-   "stop_price": 0.0004324820604564088,
+   "peak": 0.7141616761583526,
+   "stop_price": 0.4877267208218555,
    "trail_price": null,
-   "sell_by": "2026-12-27 15:30"
+   "sell_by": "2026-12-27 20:30"
   },
   {
-   "coin": "SOLC",
-   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-   "entry_price": 0.0012259102075454478,
-   "entry_at": "2026-12-27 09:55",
+   "coin": "TAPP",
+   "pool": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
+   "entry_price": 0.0002913676040785166,
+   "entry_at": "2026-12-27 14:50",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.0044,
+   "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.0015220660189268346,
-   "stop_price": 0.0008581371452818134,
+   "peak": 0.0003324439586088893,
+   "stop_price": 0.0002039573228549616,
    "trail_price": null,
-   "sell_by": "2026-12-27 15:55"
+   "sell_by": "2026-12-27 20:50"
   },
   {
    "coin": "INSTAR",
@@ -98,13 +98,31 @@
    "took_half": false,
    "cost": 0.0094,
    "banked": 0.0,
-   "peak": 0.00043476923971338017,
+   "peak": 0.0005141746187181683,
    "stop_price": 0.0003043384677993661,
    "trail_price": null,
    "sell_by": "2026-12-27 15:50"
   }
  ],
  "last_closed": [
+  {
+   "coin": "SOLC",
+   "pnl": 1.93,
+   "reason": "time stop",
+   "at": "2026-12-27 15:50"
+  },
+  {
+   "coin": "TINFOIL",
+   "pnl": -0.17,
+   "reason": "time stop",
+   "at": "2026-12-27 15:25"
+  },
+  {
+   "coin": "TAPP",
+   "pnl": -8.65,
+   "reason": "hard stop",
+   "at": "2026-12-27 13:45"
+  },
   {
    "coin": "UGR",
    "pnl": 3.22,
@@ -116,24 +134,6 @@
    "pnl": -6.73,
    "reason": "time stop",
    "at": "2026-12-27 12:00"
-  },
-  {
-   "coin": "Qavvi",
-   "pnl": 7.6,
-   "reason": "time stop",
-   "at": "2026-12-27 13:10"
-  },
-  {
-   "coin": "SOLC",
-   "pnl": -2.26,
-   "reason": "time stop",
-   "at": "2026-12-27 08:25"
-  },
-  {
-   "coin": "20267",
-   "pnl": -2.8,
-   "reason": "time stop",
-   "at": "2026-12-27 08:35"
   }
  ]
 }
