@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:34:51Z",
+ "updated": "2026-12-27T04:20:24Z",
  "trade_usd": 25.0,
  "closed_trades": 158,
  "wins": 46,
@@ -14,7 +14,7 @@
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.0012465581823023796,
+   "peak": 0.001337641820738952,
    "stop_price": 0.000697346905763758,
    "trail_price": null,
    "sell_by": "2026-12-27 05:55"
@@ -32,6 +32,34 @@
    "stop_price": 0.0001215260415733778,
    "trail_price": null,
    "sell_by": "2026-12-27 05:15"
+  },
+  {
+   "coin": "HELP",
+   "pool": "HtZPyCXWLnoMGpN4Fn18bBxivGeD99xSvwVHdqvHcQ44",
+   "entry_price": 0.0015222927849592761,
+   "entry_at": "2026-12-27 01:35",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0067,
+   "banked": 0.0,
+   "peak": 0.0015892595357389246,
+   "stop_price": 0.0010656049494714931,
+   "trail_price": null,
+   "sell_by": "2026-12-27 07:35"
+  },
+  {
+   "coin": "20267",
+   "pool": "Ggp7xz31wpVtz2fL74r6NMbWyDJtXkJvjLDdvjfFxMaA",
+   "entry_price": 0.0002023470302489986,
+   "entry_at": "2026-12-27 02:10",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0118,
+   "banked": 0.0,
+   "peak": 0.00021192649343328168,
+   "stop_price": 0.00014164292117429901,
+   "trail_price": null,
+   "sell_by": "2026-12-27 08:10"
   },
   {
    "coin": "SOLC",
