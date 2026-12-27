@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T19:14:06Z",
+ "updated": "2026-12-27T22:00:52Z",
  "trade_usd": 25.0,
- "closed_trades": 173,
- "wins": 52,
- "net": -349.66,
+ "closed_trades": 177,
+ "wins": 54,
+ "net": -358.99,
  "positions": [
   {
    "coin": "Pilly",
@@ -20,20 +20,6 @@
    "sell_by": "2026-12-27 23:45"
   },
   {
-   "coin": "Qavvi",
-   "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
-   "entry_price": 0.0003030957360576796,
-   "entry_at": "2026-12-27 13:25",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.023,
-   "banked": 0.0,
-   "peak": 0.0003030957360576796,
-   "stop_price": 0.00021216701524037572,
-   "trail_price": null,
-   "sell_by": "2026-12-27 19:25"
-  },
-  {
    "coin": "FCR",
    "pool": "DFC8SFNA1saU7bKjPJoNgXXxUoh8N2eVNZbbCYYj5huX",
    "entry_price": 0.26395257375478864,
@@ -42,7 +28,7 @@
    "took_half": false,
    "cost": 0.012,
    "banked": 0.0,
-   "peak": 0.27713552696578614,
+   "peak": 0.30984225653866826,
    "stop_price": 0.18476680162835205,
    "trail_price": null,
    "sell_by": "2026-12-27 23:35"
@@ -62,32 +48,18 @@
    "sell_by": "2026-12-27 22:10"
   },
   {
-   "coin": "UGR",
-   "pool": "Ai7872WYd1pKi636EWKpHUibM6cfWK9vvBN9WVA7ireP",
-   "entry_price": 0.6967524583169364,
-   "entry_at": "2026-12-27 14:30",
+   "coin": "TINFOIL",
+   "pool": "4GVHSD4mT92qZCEe1YaJNYQBmRn65Mzyu6zGBDCyckNP",
+   "entry_price": 0.0006174834654506801,
+   "entry_at": "2026-12-27 19:35",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.0074,
+   "cost": 0.0144,
    "banked": 0.0,
-   "peak": 0.7560605574192822,
-   "stop_price": 0.4877267208218555,
+   "peak": 0.0006348262378199756,
+   "stop_price": 0.000432238425815476,
    "trail_price": null,
-   "sell_by": "2026-12-27 20:30"
-  },
-  {
-   "coin": "TAPP",
-   "pool": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
-   "entry_price": 0.0002913676040785166,
-   "entry_at": "2026-12-27 14:50",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.012,
-   "banked": 0.0,
-   "peak": 0.0003324439586088893,
-   "stop_price": 0.0002039573228549616,
-   "trail_price": null,
-   "sell_by": "2026-12-27 20:50"
+   "sell_by": "2026-12-28 01:35"
   },
   {
    "coin": "INSTAR",
@@ -102,52 +74,38 @@
    "stop_price": 0.0003503962342328002,
    "trail_price": null,
    "sell_by": "2026-12-27 23:55"
-  },
-  {
-   "coin": "PRECIOUS",
-   "pool": "GgwjQaHvx1JCctqPBgxfnYLHqc5SvEQs1rgY2gqtXb2A",
-   "entry_price": 0.00040143154617022965,
-   "entry_at": "2026-12-27 15:55",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.0028,
-   "banked": 0.0,
-   "peak": 0.0004953168662262869,
-   "stop_price": 0.00028100208231916074,
-   "trail_price": null,
-   "sell_by": "2026-12-27 21:55"
   }
  ],
  "last_closed": [
+  {
+   "coin": "PRECIOUS",
+   "pnl": 1.75,
+   "reason": "time stop",
+   "at": "2026-12-27 21:50"
+  },
+  {
+   "coin": "TAPP",
+   "pnl": -7.92,
+   "reason": "hard stop",
+   "at": "2026-12-27 20:20"
+  },
+  {
+   "coin": "UGR",
+   "pnl": 2.8,
+   "reason": "time stop",
+   "at": "2026-12-27 20:25"
+  },
+  {
+   "coin": "Qavvi",
+   "pnl": -5.96,
+   "reason": "time stop",
+   "at": "2026-12-27 19:20"
+  },
   {
    "coin": "INSTAR",
    "pnl": 1.62,
    "reason": "time stop",
    "at": "2026-12-27 16:20"
-  },
-  {
-   "coin": "20267",
-   "pnl": -3.46,
-   "reason": "time stop",
-   "at": "2026-12-27 16:00"
-  },
-  {
-   "coin": "HELP",
-   "pnl": -2.23,
-   "reason": "time stop",
-   "at": "2026-12-27 16:35"
-  },
-  {
-   "coin": "Pilly",
-   "pnl": -1.83,
-   "reason": "time stop",
-   "at": "2026-12-27 16:00"
-  },
-  {
-   "coin": "SOLC",
-   "pnl": 1.93,
-   "reason": "time stop",
-   "at": "2026-12-27 15:50"
   }
  ]
 }
