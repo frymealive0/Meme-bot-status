@@ -1,37 +1,23 @@
 {
- "updated": "2026-12-27T04:20:24Z",
+ "updated": "2026-12-27T07:33:29Z",
  "trade_usd": 25.0,
- "closed_trades": 158,
- "wins": 46,
- "net": -335.15,
+ "closed_trades": 160,
+ "wins": 48,
+ "net": -330.73,
  "positions": [
-  {
-   "coin": "Pilly",
-   "pool": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
-   "entry_price": 0.0009962098653767972,
-   "entry_at": "2026-12-26 23:55",
-   "remaining": 1.0,
-   "took_half": false,
-   "cost": 0.012,
-   "banked": 0.0,
-   "peak": 0.001337641820738952,
-   "stop_price": 0.000697346905763758,
-   "trail_price": null,
-   "sell_by": "2026-12-27 05:55"
-  },
   {
    "coin": "Qavvi",
    "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
-   "entry_price": 0.00017360863081911115,
-   "entry_at": "2026-12-26 23:15",
+   "entry_price": 0.00020547432163648535,
+   "entry_at": "2026-12-27 07:15",
    "remaining": 1.0,
    "took_half": false,
-   "cost": 0.0235,
+   "cost": 0.0152,
    "banked": 0.0,
-   "peak": 0.00024126775368025317,
-   "stop_price": 0.0001215260415733778,
+   "peak": 0.00020831536628619106,
+   "stop_price": 0.00014383202514553975,
    "trail_price": null,
-   "sell_by": "2026-12-27 05:15"
+   "sell_by": "2026-12-27 13:15"
   },
   {
    "coin": "HELP",
@@ -46,6 +32,20 @@
    "stop_price": 0.0010656049494714931,
    "trail_price": null,
    "sell_by": "2026-12-27 07:35"
+  },
+  {
+   "coin": "FCR",
+   "pool": "DFC8SFNA1saU7bKjPJoNgXXxUoh8N2eVNZbbCYYj5huX",
+   "entry_price": 0.2887285611526053,
+   "entry_at": "2026-12-27 06:05",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.012,
+   "banked": 0.0,
+   "peak": 0.29056236433573696,
+   "stop_price": 0.2021099928068237,
+   "trail_price": null,
+   "sell_by": "2026-12-27 12:05"
   },
   {
    "coin": "20267",
@@ -74,9 +74,35 @@
    "stop_price": 0.000920925699521584,
    "trail_price": null,
    "sell_by": "2026-12-27 04:45"
+  },
+  {
+   "coin": "UGR",
+   "pool": "Ai7872WYd1pKi636EWKpHUibM6cfWK9vvBN9WVA7ireP",
+   "entry_price": 0.6107356947195226,
+   "entry_at": "2026-12-27 07:00",
+   "remaining": 1.0,
+   "took_half": false,
+   "cost": 0.0065,
+   "banked": 0.0,
+   "peak": 0.6205563538585467,
+   "stop_price": 0.4275149863036658,
+   "trail_price": null,
+   "sell_by": "2026-12-27 13:00"
   }
  ],
  "last_closed": [
+  {
+   "coin": "Qavvi",
+   "pnl": 1.58,
+   "reason": "time stop",
+   "at": "2026-12-27 05:10"
+  },
+  {
+   "coin": "Pilly",
+   "pnl": 2.84,
+   "reason": "time stop",
+   "at": "2026-12-27 05:50"
+  },
   {
    "coin": "ZANT",
    "pnl": -7.92,
@@ -94,18 +120,6 @@
    "pnl": 2.1,
    "reason": "time stop",
    "at": "2026-12-26 23:40"
-  },
-  {
-   "coin": "Pilly",
-   "pnl": 5.14,
-   "reason": "time stop",
-   "at": "2026-12-26 23:45"
-  },
-  {
-   "coin": "20267",
-   "pnl": -7.83,
-   "reason": "hard stop",
-   "at": "2026-12-26 20:10"
   }
  ]
 }
